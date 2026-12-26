@@ -2,7 +2,7 @@
 
 **Compara propuestas laborales en Perú con números reales, no con sueldos brutos engañosos.**
 
-Aplicación web pública: [compensa-steel.vercel.app](https://compensa-steel.vercel.app)
+Aplicación web pública: [compensa-steel.vercel.app](https://compensa-steel.vercel.app) · Versión actual: `v1.0.0`
 
 ## Propósito
 

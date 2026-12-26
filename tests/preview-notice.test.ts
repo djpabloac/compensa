@@ -1,5 +1,9 @@
+/// <reference types="vite/client" />
 import { describe, expect, it } from "vitest";
+import packageJson from "../package.json";
+import readmeContent from "../README.md?raw";
 import {
+  APP_VERSION,
   LICENSE_NAME,
   LICENSE_SHORT,
   LICENSE_URL,
@@ -84,5 +88,11 @@ describe("preview notice onboarding versioning", () => {
     expect(LICENSE_SHORT).toBe("MIT");
     expect(LICENSE_NAME).toContain("MIT");
     expect(LICENSE_URL).toBe(`${REPO_GITHUB_URL}/blob/main/LICENSE`);
+  });
+
+  it("mantiene sincronizada la versión entre package.json, la app y README.md", () => {
+    expect(APP_VERSION).toBe(packageJson.version);
+    expect(PREVIEW_NOTICE_VERSION).toBe(packageJson.version);
+    expect(readmeContent).toContain(`v${packageJson.version}`);
   });
 });

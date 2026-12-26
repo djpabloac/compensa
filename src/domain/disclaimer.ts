@@ -1,3 +1,5 @@
+import { version as PACKAGE_VERSION } from "../../package.json";
+
 /**
  * Textos centralizados de estado preview, descargo de responsabilidad y firma de autoría.
  * Se reutilizan en la interfaz web, el reporte PDF y el reporte HTML descargable
@@ -16,9 +18,10 @@ export const PREVIEW_DISCLAIMER_TITLE =
 export const PREVIEW_DISCLAIMER_BODY =
   "Compensa se encuentra en versión preview de simulación referencial. Los resultados se calculan únicamente con los datos ingresados por el usuario y parámetros tributarios generales editables; no constituyen asesoría legal, laboral, contable, tributaria ni financiera, ni garantizan exactitud frente a la boleta de pago real, políticas del empleador o liquidación ante SUNAT. Esta herramienta no determina, justifica ni reemplaza el criterio ni la decisión humana final: cualquier aceptación, rechazo o negociación laboral basada en esta simulación es responsabilidad exclusiva de quien decide. Valida siempre las condiciones reales con el empleador o un profesional especializado.";
 
-// Incrementar esta versión cuando cambie el aviso o haya una actualización relevante:
-// fuerza a que el onboarding vuelva a mostrarse incluso a quienes marcaron "No volver a mostrar".
-export const PREVIEW_NOTICE_VERSION = "2026.12.3";
+// Fuente única de verdad: sincronizada con package.json (y el tag Git v<version>).
+// Cambiar la versión en package.json fuerza a que el onboarding vuelva a mostrarse.
+export const APP_VERSION = PACKAGE_VERSION;
+export const PREVIEW_NOTICE_VERSION = APP_VERSION;
 export const PREVIEW_NOTICE_STORAGE_KEY = "compensa:preview-notice:version";
 
 export const AUTHOR_GITHUB_HANDLE = "@djpabloac";
@@ -29,7 +32,7 @@ export const REPO_GITHUB_DISPLAY = "github.com/djpabloac/compensa";
 export const LICENSE_SHORT = "MIT";
 export const LICENSE_NAME = "Licencia MIT";
 export const LICENSE_URL = "https://github.com/djpabloac/compensa/blob/main/LICENSE";
-export const AUTHOR_SIGNATURE_LINE = `${REPO_GITHUB_DISPLAY} · ${LICENSE_NAME}`;
+export const AUTHOR_SIGNATURE_LINE = `${REPO_GITHUB_DISPLAY} · v${APP_VERSION} · ${LICENSE_NAME}`;
 
 export const PRIVACY_LOCAL_TITLE = "Tus datos se quedan en tu navegador";
 export const PRIVACY_LOCAL_TEXT =

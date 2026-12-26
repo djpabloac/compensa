@@ -16,6 +16,7 @@ import {
   getRealAmountByMode,
 } from "@/domain/calculator";
 import {
+  APP_VERSION,
   LICENSE_NAME,
   PREVIEW_BADGE_LABEL,
   PREVIEW_DISCLAIMER_BODY,
@@ -1193,7 +1194,7 @@ export function buildComparisonHtmlReport(input: ComparisonHtmlInput): string {
       <p>${escapeHtml(PREVIEW_DISCLAIMER_BODY)}</p>
       <div class="params-foot"><strong>Parámetros aplicados${isTaxConfigModified ? " (personalizados)" : ""}:</strong> ${escapeHtml(rulesSummary)}</div>
       <div class="author-foot">
-        <span><strong>Compensa</strong> · Preview · ${escapeHtml(LICENSE_NAME)}</span>
+        <span><strong>Compensa</strong> · Preview v${escapeHtml(APP_VERSION)} · ${escapeHtml(LICENSE_NAME)}</span>
         <a class="author-link" href="${escapeHtml(REPO_GITHUB_URL)}" target="_blank" rel="noopener noreferrer">${escapeHtml(REPO_GITHUB_DISPLAY)}</a>
       </div>
     </footer>
