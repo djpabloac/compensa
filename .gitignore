@@ -1,6 +1,5 @@
 # Dependencias y cache local
 node_modules
-.pnpm-store
 
 # Build y reportes generados
 dist
@@ -17,7 +16,6 @@ coverage
 # Logs y temporales
 *.log
 npm-debug.log*
-pnpm-debug.log*
 
 # Sistema operativo y editores
 .DS_Store
