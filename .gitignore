@@ -1,0 +1,37 @@
+# Dependencias y cache local
+node_modules
+.pnpm-store
+
+# Build y reportes generados
+dist
+coverage
+.vitest
+*.tsbuildinfo
+
+# Variables de entorno y locales
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs y temporales
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Exportaciones generadas por el usuario
+compensa-*.pdf
+compensa-*.html
+compensa-*.json
+sueldo-real-*.pdf
+sueldo-real-*.html
+sueldo-real-*.json

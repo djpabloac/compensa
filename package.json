@@ -1,0 +1,38 @@
+{
+  "name": "compensa",
+  "version": "1.0.0",
+  "description": "Comparador de propuestas laborales en Perú por sueldo real disponible, 100 % local y de código abierto.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "homepage": "https://compensa-steel.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/djpabloac/compensa.git"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@mdi/js": "^7.4.47",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.2.0",
+    "vitest": "^3.2.4"
+  }
+}
